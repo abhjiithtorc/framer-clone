@@ -1,0 +1,16 @@
+{
+  "name": "framer-exporter",
+  "version": "1.0.0",
+  "description": "Self-host any Framer site: render every route in headless Chromium, capture all assets, output a deployable static folder.",
+  "type": "module",
+  "bin": {
+    "framer-export": "export.js"
+  },
+  "scripts": {
+    "export": "node export.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "playwright": "^1.48.0"
+  }
+}
